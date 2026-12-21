@@ -4,7 +4,7 @@
 
 I work on a microservice system by day, and I design, build and publish my own apps under the name [Builtlab](https://builtlab.io.vn).
 
-<img src="./assets/what-i-do.svg" width="100%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis. On my own: 10 published apps with more than 1,700 installs on Google Play.">
+<img src="./assets/intro.svg" width="100%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis. On my own: 10 published apps with more than 1,700 installs on Google Play. Also builds with Next.js, AWS, Go, Flutter and SwiftUI.">
 
 <p>
 <a href="https://builtlab.io.vn"><img src="./assets/link-portfolio.svg" height="36" alt="Portfolio"></a>
@@ -49,9 +49,9 @@ More case studies are on [builtlab.io.vn/work](https://builtlab.io.vn/work).
 
 | Backend | Mobile | Web | Running it |
 | :-- | :-- | :-- | :-- |
-| NestJS, Go, Spring Boot | Flutter | React | Azure |
-| Kafka, Redis, gRPC | SwiftUI | Next.js | Docker, GitHub Actions |
-| PostgreSQL, MySQL | Kotlin Multiplatform, Jetpack Compose | TypeScript | Grafana |
+| NestJS, Go, Spring Boot | Flutter | Next.js, React | Azure, AWS |
+| Kafka, Redis, gRPC | SwiftUI | TypeScript | Docker, GitHub Actions |
+| PostgreSQL, MySQL | Kotlin Multiplatform, Jetpack Compose | Tailwind CSS | Grafana |
 
 ## Also working on
 
