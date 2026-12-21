@@ -4,10 +4,7 @@
 
 I work on a microservice system by day, and I design, build and publish my own apps under the name [Builtlab](https://builtlab.io.vn).
 
-<p>
-<img src="./assets/at-work.svg" width="49%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis">
-<img src="./assets/on-my-own.svg" width="49%" align="right" alt="On my own: 10 published apps with more than 1,700 installs on Google Play">
-</p>
+<img src="./assets/what-i-do.svg" width="100%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis. On my own: 10 published apps with more than 1,700 installs on Google Play.">
 
 <p>
 <a href="https://builtlab.io.vn"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
