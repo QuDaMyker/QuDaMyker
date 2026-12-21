@@ -1,10 +1,21 @@
-<img src="./assets/hero.svg" width="100%" alt="Phạm Quốc Danh. I build the whole path, from app to database.">
+<img src="./assets/hero.svg" width="100%" alt="Dawn Phạm. I build the whole path, from app to database.">
 
-Hi, I'm Danh, also known as Dawn. Right now I work on a **microservice system built with NestJS, Kafka and Redis, running on Azure**. Outside of that, I design, build and publish my own apps under the name [Builtlab](https://builtlab.io.vn).
+### Hi, I'm Dawn.
 
-There are 10 of them on the stores so far, with more than 1,700 installs on Google Play.
+I work on a microservice system by day, and I design, build and publish my own apps under the name [Builtlab](https://builtlab.io.vn).
 
-[Portfolio](https://builtlab.io.vn) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/pqdanh/) &nbsp;|&nbsp; [Email](mailto:quocdanhmyker@gmail.com) &nbsp;|&nbsp; [Google Play](https://play.google.com/store/apps/dev?id=8580484381159959889) &nbsp;|&nbsp; [App Store](https://apps.apple.com/us/developer/pham-quoc-danh/id1817930428)
+<p>
+<img src="./assets/at-work.svg" width="49%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis">
+<img src="./assets/on-my-own.svg" width="49%" align="right" alt="On my own: 10 published apps with more than 1,700 installs on Google Play">
+</p>
+
+<p>
+<a href="https://builtlab.io.vn"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/pqdanh/"><img src="./assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:quocdanhmyker@gmail.com"><img src="./assets/link-email.svg" height="40" alt="Email"></a>
+<a href="https://play.google.com/store/apps/dev?id=8580484381159959889"><img src="./assets/link-google-play.svg" height="40" alt="Google Play"></a>
+<a href="https://apps.apple.com/us/developer/pham-quoc-danh/id1817930428"><img src="./assets/link-app-store.svg" height="40" alt="App Store"></a>
+</p>
 
 ## Apps you can install today
 
@@ -39,10 +50,11 @@ More case studies are on [builtlab.io.vn/work](https://builtlab.io.vn/work).
 
 ## Tools I reach for
 
-**Backend:** NestJS, Kafka, Redis, Go, Spring Boot, gRPC, PostgreSQL, MySQL<br>
-**Mobile:** Flutter, SwiftUI, Kotlin Multiplatform, Jetpack Compose<br>
-**Web:** React, Next.js, TypeScript<br>
-**Running it:** Azure, Docker, GitHub Actions, Grafana
+| Backend | Mobile | Web | Running it |
+| :-- | :-- | :-- | :-- |
+| NestJS, Go, Spring Boot | Flutter | React | Azure |
+| Kafka, Redis, gRPC | SwiftUI | Next.js | Docker, GitHub Actions |
+| PostgreSQL, MySQL | Kotlin Multiplatform, Jetpack Compose | TypeScript | Grafana |
 
 ## Also working on
 
