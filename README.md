@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Dawn Phạm. I build the whole path, from app to database.">
+<img src="./assets/banner.svg" width="100%" alt="Dawn Phạm. I build the whole path, from app to database.">
 
 ### Hi, I'm Dawn.
 
@@ -7,11 +7,11 @@ I work on a microservice system by day, and I design, build and publish my own a
 <img src="./assets/what-i-do.svg" width="100%" alt="At work: microservices running on Azure, with NestJS, Kafka and Redis. On my own: 10 published apps with more than 1,700 installs on Google Play.">
 
 <p>
-<a href="https://builtlab.io.vn"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/pqdanh/"><img src="./assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
-<a href="mailto:quocdanhmyker@gmail.com"><img src="./assets/link-email.svg" height="40" alt="Email"></a>
-<a href="https://play.google.com/store/apps/dev?id=8580484381159959889"><img src="./assets/link-google-play.svg" height="40" alt="Google Play"></a>
-<a href="https://apps.apple.com/us/developer/pham-quoc-danh/id1817930428"><img src="./assets/link-app-store.svg" height="40" alt="App Store"></a>
+<a href="https://builtlab.io.vn"><img src="./assets/link-portfolio.svg" height="36" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/pqdanh/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="mailto:quocdanhmyker@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email"></a>
+<a href="https://play.google.com/store/apps/dev?id=8580484381159959889"><img src="./assets/link-google-play.svg" height="36" alt="Google Play"></a>
+<a href="https://apps.apple.com/us/developer/pham-quoc-danh/id1817930428"><img src="./assets/link-app-store.svg" height="36" alt="App Store"></a>
 </p>
 
 ## Apps you can install today
